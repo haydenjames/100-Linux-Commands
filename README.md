@@ -33,15 +33,15 @@ Pictured:  **[btop](https://linuxblog.io/btop-the-htop-alternative/)**  – *Als
 27.  [`sudo`](https://linuxblog.io/sudo-command-in-linux-with-examples/)  – execute commands with administrative privilege.  
 28.  [`cd`](https://linuxblog.io/navigating-the-linux-file-system-with-the-cd-command/)  – directory navigation.  
 29.  [`pwd`](https://linuxblog.io/get-started-with-linux-top-10-commands-for-new-users/)  – shows your current directory location.  
-30.  `[cp](https://linuxblog.io/cp-command-linux/)`  – copying files and folders.  
+30.  [`cp`](https://linuxblog.io/cp-command-linux/)  – copying files and folders.  
 31.  [`mv`](https://linuxblog.io/mv-command-in-linux-with-examples/)  – moving files and folders.  
 32.  [`rm`](https://linuxblog.io/rm-command-in-linux-w-examples/)  – removing files and folders.  
 33.  [`mkdir`](https://linuxblog.io/mkdir-command-in-linux-w-examples/)  – create or make new directories.  
 34.  [`touch`](https://linuxblog.io/touch-command-in-linux-w-examples/)  – used to update the access date and modification date of a computer file or directory.  
 35.  [`man`](https://linuxblog.io/man-command-in-linux-examples/)  – for reading system reference manuals.  
 36.  [`apropos`](https://linuxblog.io/apropos-command-in-linux-w-examples/)  – Search man page names and descriptions.
-37.  `rsync`  – remote file transfers and syncing.  
-38.  `tar`  – an archiving utility.  
+37.  [`rsync`](https://linuxblog.io/rsync-command-in-linux-with-examples/)  – remote file transfers and syncing.  
+38.  [`tar`](https://linuxblog.io/tar-command-in-linux-with-examples/)  – an archiving utility.  
 39.  `gzip`  – file compression and decompression.  
 40.  `bzip2`  – similar to gzip. It uses a different compression algorithm.  
 41.  `zip`  – for packaging and compressing (to archive) files.  
@@ -58,7 +58,7 @@ Pictured:  **[btop](https://linuxblog.io/btop-the-htop-alternative/)**  – *Als
 52.  `dig`  – DNS lookup utility.
 53.  `wget`  – retrieve files over HTTP, HTTPS, FTP, and FTPS.  
 54.  [`curl`](https://linuxblog.io/analyze-websites-ttfb-time-first-byte/)  – transferring data using various network protocols. (supports more protocols than wget)  
-55.  `[dd](https://linuxblog.io/web-host-doesnt-want-read-benchmark-vps/)`  – convert and copy files.  
+55.  [`dd`](https://linuxblog.io/web-host-doesnt-want-read-benchmark-vps/)  – convert and copy files.  
 56.  `fdisk`  – manipulate the disk partition table.  
 57.  `parted`  – for creating and manipulating partition tables.  
 58.  `blkid`  – command-line utility to locate/print block device attributes.  
@@ -80,7 +80,7 @@ Pictured:  **[btop](https://linuxblog.io/btop-the-htop-alternative/)**  – *Als
 74.  `less`  – similar to the more command with additional features.  
 75.  `tail`  – used to display the tail end of a text file or piped data.  
 76.  `dmesg`  – prints the message buffer of the kernel ring.  
-77.  `journalctl`  – query the systemd journal.  
+77.  [`journalctl`](https://linuxblog.io/journalctl-guide-reading-linux-system-logs/)  – query the systemd journal.  
 78.  `kill`  – terminate a process.  
 79.  `killall` – Sends a kill signal to all instances of a process by name.  
 80.  `sleep`  – suspends program execution for a specified time.  
